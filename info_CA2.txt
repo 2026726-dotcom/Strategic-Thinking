@@ -1,0 +1,10 @@
+dataset1_labelling: 
+https://sandy.unl.edu/record/50?v=tab
+Title: BE Choice Experiment Healthy Food Labeling
+About: Data generated from an in-store choice experiment with shoppers on generic, identity-priming, or social norms-based labels highlighting healthy foods
+
+
+dataset2
+https://figshare.com/articles/dataset/Dataset_to_strong_Does_the_Label_Fit_the_Channel_strong_strong_How_Bricks_and_Clicks_Influence_Demand_for_Environmental_and_Social_Sustainability_Labels_strong_/23694375
+File:dataset2
+About:Does the Label Fit the Channel? How “Bricks” and “Clicks” Influence Demand for Environmental and Social Sustainability Labels
