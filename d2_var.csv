@@ -1,0 +1,44 @@
+Variable,Description
+subcategory,Name of category
+n_conv_s1,Nr of distinct conventional products (no environmental or social labels) in Study 1
+n_environmental_s1,Nr of distinct products with environmental labels in Study 1
+n_ethical_s1,Nr of distinct products with social labels in Study 1
+n_on_conv_s1,Nr of distinct conventional products (no environmental or social labels) purchased online in Study 1
+n_on_environmental_s1,Nr of distinct products with environmental labels purchased online in Study 1
+n_on_ethical_s1,Nr of distinct products with social labels purchased online in Study 1
+n_off_conv_s1,Nr of distinct conventional products (no environmental or social labels) purchased offline in Study 1
+n_off_environmental_s1,Nr of distinct products with environmental labels purchased offline in Study 1
+n_off_ethical_s1,Nr of distinct products with social labels purchased offline in Study 1
+n_conv_total_s1,Nr of total conventional products (no environmental or social labels) purchased in Study 1
+n_environmental_total_s1,Nr of total products with environmental labels purchased in Study 1
+n_ethical_total_s1,Nr of total products with social labels purchased in Study 1
+n_on_conv_total_s1,Nr of total conventional products (no environmental or social labels) purchased online in Study 1
+n_on_environmental_total_s1,Nr of total products with environmental labels purchased online in Study 1
+n_on_ethical_total_s1,Nr of total products with social labels purchased online in Study 1
+n_off_conv_total_s1,Nr of total conventional products (no environmental or social labels) purchased offline in Study 1
+n_off_environmental_total_s1,Nr of total products with environmental labels purchased offline in Study 1
+n_off_ethical_total_s1,Nr of total products with social labels purchased offline in Study 1
+n_conv_sharesales_s1,Conventional products (no environmental or social labels) share of total sales in Study 1
+n_environmental_sharesales_s1,Products with environmental labels share of total sales in Study 1
+n_ethical_sharesales_s1,Products with social labels share of total sales in Study 1
+n_conv_s2,Nr of distinct conventional products (no environmental or social labels) in Study 2
+n_environmental_s2,Nr of distinct products with environmental labels in Study 2
+n_ethical_s2,Nr of distinct products with social labels in Study 2
+n_on_conv_s2,Nr of distinct conventional products (no environmental or social labels) purchased online in Study 2
+n_on_environmental_s2,Nr of distinct products with environmental labels purchased online in Study 2
+n_on_ethical_s2,Nr of distinct products with social labels purchased online in Study 2
+n_off_conv_s2,Nr of distinct conventional products (no environmental or social labels) purchased offline in Study 2
+n_off_environmental_s2,Nr of distinct products with environmental labels purchased offline in Study 2
+n_off_ethical_s2,Nr of distinct products with social labels purchased offline in Study 2
+n_conv_total_s2,Nr of total conventional products (no environmental or social labels) purchased in Study 2
+n_environmental_total_s2,Nr of total products with environmental labels purchased in Study 2
+n_ethical_total_s2,Nr of total products with social labels purchased in Study 2
+n_on_conv_total_s2,Nr of total conventional products (no environmental or social labels) purchased online in Study 2
+n_on_environmental_total_s2,Nr of total products with environmental labels purchased online in Study 2
+n_on_ethical_total_s2,Nr of total products with social labels purchased online in Study 2
+n_off_conv_total_s2,Nr of total conventional products (no environmental or social labels) purchased offline in Study 2
+n_off_environmental_total_s2,Nr of total products with environmental labels purchased offline in Study 2
+n_off_ethical_total_s2,Nr of total products with social labels purchased offline in Study 2
+n_conv_sharesales_s2,Conventional products (no environmental or social labels) share of total sales in Study 2
+n_environmental_sharesales_s2,Products with environmental labels share of total sales in Study 2
+n_ethical_sharesales_s2,Products with social labels share of total sales in Study 2
